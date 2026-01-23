@@ -5,8 +5,8 @@ from psycopg2 import sql
 from psycopg2.extensions import ISOLATION_LEVEL_AUTOCOMMIT
 
 #Б9123-09.03.04, подгруппа 5
-#Producer: Жуков Никита
-#Consumer:  Умрилов Егор
+#Producer: Угринович Сергей
+#Consumer: Юрьев Артём
 
 consumer = KafkaConsumer(
     'etl-topic',

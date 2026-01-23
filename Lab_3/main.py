@@ -15,8 +15,8 @@ from kafka import KafkaProducer
 from kafka.errors import KafkaError
 
 #Б9123-09.03.04, подгруппа 5
-#Producer: Жуков Никита
-#Consumer:  Умрилов Егор
+#Producer: Угринович Сергей
+#Consumer:  Юрьев Артём
 
 Window.size = (900, 650)
 Window.clearcolor = (0.15, 0.15, 0.2, 1)
